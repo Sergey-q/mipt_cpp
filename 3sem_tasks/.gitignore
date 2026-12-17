@@ -1,0 +1,25 @@
+# build
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.out
+myapp
+raii_demo
+table_demo
+copy_to_stdout
+copy_to_file
+
+# картинки, если генерируются
+*.ppm
+*.png
+
+# IDE
+.vscode/
+.idea/
+.cache/
+
+# временные
+*.log
+*~
